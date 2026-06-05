@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Desk/table -->
+  <rect x="60" y="180" width="280" height="12" rx="4" fill="#8d6e63"/>
+  <rect x="80" y="192" width="10" height="70" fill="#795548"/>
+  <rect x="310" y="192" width="10" height="70" fill="#795548"/>
+  <!-- Monitor -->
+  <rect x="130" y="90" width="140" height="90" rx="8" fill="#37474f"/>
+  <rect x="138" y="98" width="124" height="74" rx="4" fill="#e3f2fd"/>
+  <rect x="155" y="110" width="90" height="8" rx="2" fill="#90caf9"/>
+  <rect x="155" y="125" width="70" height="6" rx="2" fill="#b0bec5"/>
+  <rect x="155" y="136" width="55" height="6" rx="2" fill="#b0bec5"/>
+  <!-- Monitor stand -->
+  <rect x="185" y="174" width="30" height="8" rx="2" fill="#455a64"/>
+  <!-- Keyboard -->
+  <rect x="120" y="195" width="110" height="18" rx="4" fill="#546e7a"/>
+  <!-- Mouse -->
+  <ellipse cx="258" cy="202" rx="10" ry="12" fill="#546e7a"/>
+  <!-- Person silhouette -->
+  <circle cx="290" cy="130" r="20" fill="#90a4ae" opacity="0.5"/>
+  <ellipse cx="290" cy="185" rx="30" ry="28" fill="#90a4ae" opacity="0.5"/>
+  <!-- Envelope icon top right -->
+  <rect x="300" y="30" width="70" height="48" rx="6" fill="#f57c00" opacity="0.85"/>
+  <polyline points="310,42 335,66 360,42" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Phone icon -->
+  <path d="M65 45 Q65 35 75 30 L90 30 Q95 30 95 38 L92 48 Q90 55 82 55 Q65 55 60 40 Z" fill="#00838f" opacity="0.7"/>
+  <text x="200" y="295" text-anchor="middle" fill="#455a64" font-size="12" font-weight="600">联系我们 · Contact Us</text>
+</svg>

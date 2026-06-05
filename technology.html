@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>化工控制技术 · ChemCtrl</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-icon">⚗️</span>
+      <span>ChemCtrl 化工控制</span>
+    </a>
+    <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">📋 产品说明书</a>
+      <a href="technology.html" class="active">🔬 控制技术</a>
+      <a href="cases.html">🏭 应用案例</a>
+      <a href="contact.html">📞 联系我们</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-content">
+
+<!-- ========== 页面 Hero ========== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>🔬 化工控制技术</h1>
+    <p>从基础控制理论到现代工业自动化系统</p>
+  </div>
+</section>
+
+<!-- ========== 控制理论概述 ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>过程控制基础</h2>
+      <p>化工过程控制的核心概念与原理</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-icon blue">📐</div>
+        <h3>PID 控制</h3>
+        <p>比例-积分-微分控制是工业过程中应用最广泛的控制算法。P 提供快速响应，I 消除稳态误差，D 抑制振荡。通过合理整定 PID 参数，可实现精确的温度、压力、流量和液位控制。</p>
+        <span class="tag tag-blue">核心算法</span>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">🔗</div>
+        <h3>串级控制</h3>
+        <p>采用双回路结构，主回路控制最终被控变量，副回路快速响应内部扰动。在反应釜温度控制中，夹套温度作为副回路，可显著提升控温精度与响应速度。</p>
+        <span class="tag tag-teal">高级策略</span>
+      </div>
+      <div class="card">
+        <div class="card-icon amber">📈</div>
+        <h3>前馈控制</h3>
+        <p>在扰动影响被控变量之前即采取补偿措施。例如，根据进料流量变化预先调节加热功率，而非等待温度偏差产生后再修正，大幅提高控制品质。</p>
+        <span class="tag tag-amber">预测控制</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 控制系统架构 ========== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>控制系统架构</h2>
+      <p>现代化工控制系统的层级结构</p>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-text">
+        <h3>🏢 DCS 集散控制系统</h3>
+        <p>分散控制、集中管理是 DCS 的核心理念。现场控制站负责实时数据采集与控制运算，操作员站提供人机交互界面，工程师站用于系统组态与维护。</p>
+        <ul>
+          <li>冗余控制器保证系统可靠性</li>
+          <li>高速工业以太网实现数据同步</li>
+          <li>支持在线组态与无扰动切换</li>
+          <li>历史数据服务器记录完整运行数据</li>
+        </ul>
+      </div>
+      <div class="feature-image">
+        <img src="images/control-system.svg" alt="DCS 控制系统" style="width:100%;max-width:380px;">
+      </div>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-text">
+        <h3>🔌 PLC 可编程逻辑控制器</h3>
+        <p>PLC 以其高可靠性和灵活性成为工业控制的主力设备。从简单的顺序控制到复杂的 PID 调节，PLC 均可胜任。</p>
+        <ul>
+          <li>模块化 I/O 灵活扩展</li>
+          <li>梯形图 / STL / SCL 多种编程语言</li>
+          <li>内置 PID 功能块，调试便捷</li>
+          <li>Profinet / Modbus 等工业协议支持</li>
+        </ul>
+      </div>
+      <div class="feature-image">
+        <img src="images/process.svg" alt="PLC 控制流程" style="width:100%;max-width:400px;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 关键技术 ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>关键技术详解</h2>
+      <p>化工过程控制中的核心技术要点</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-icon blue">🌡️</div>
+        <h3>温度控制</h3>
+        <p>反应釜温度是化工过程中最关键的控制变量。采用串级 PID 策略：内环控制夹套/电加热功率，外环控制釜内温度，配合前馈补偿应对进料扰动。控温精度可达 ±0.3°C。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">💧</div>
+        <h3>液位控制</h3>
+        <p>采用差压式液位计测量，通过调节出料阀开度维持液位稳定。引入流量前馈，在进料量变化时提前调整出料量，减少液位波动。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon amber">💨</div>
+        <h3>压力控制</h3>
+        <p>通过调节气相出口阀或惰性气体补充阀维持釜内压力。配备安全阀与爆破片双重保护，超压时自动泄放，确保操作安全。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon green">🔄</div>
+        <h3>流量控制</h3>
+        <p>采用电磁流量计与电动调节阀组成流量控制回路，支持定值控制与比值控制两种模式。比值控制用于按配方比例精确配比多路进料。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 通信协议 ========== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>工业通信协议</h2>
+      <p>支撑现代工厂信息化的通信标准</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-icon blue">🌐</div>
+        <h3>OPC UA</h3>
+        <p>跨平台、面向服务的工业通信框架，支持数据访问、报警与事件、历史数据等功能。实训装置通过 OPC UA 可与 MATLAB、Python 等软件无缝集成。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">🔗</div>
+        <h3>Modbus TCP</h3>
+        <p>简单高效的工业以太网协议，广泛应用于 PLC、仪表、变频器等设备间的数据交换。支持主从架构，通信速率可达 100 Mbps。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon amber">⚡</div>
+        <h3>Profinet</h3>
+        <p>西门子推出的实时工业以太网标准，支持等时同步实时通信（IRT），适用于高速、高精度运动控制场景。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 未来趋势 ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>工业 4.0 与智能制造</h2>
+      <p>化工控制技术的未来发展方向</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-icon blue">🤖</div>
+        <h3>AI 智能控制</h3>
+        <p>基于深度强化学习的自适应控制器，无需精确数学模型即可自寻优。在复杂非线性化工过程中展现出优于传统 PID 的控制性能。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">📡</div>
+        <h3>数字孪生</h3>
+        <p>构建物理装置的高精度虚拟模型，实时同步运行数据。可用于操作员培训、故障预测、工艺优化等场景，降低试错成本。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /page-content -->
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>⚗️ ChemCtrl 化工控制实训平台</h4>
+        <p>致力于为高等院校和职业院校提供先进的化工过程控制实训解决方案，培养具备工程实践能力的高素质人才。</p>
+      </div>
+      <div>
+        <h4>快速链接</h4>
+        <a href="index.html">产品说明书</a><br>
+        <a href="technology.html">控制技术</a><br>
+        <a href="cases.html">应用案例</a><br>
+        <a href="contact.html">联系我们</a>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <a href="#">CCE-2000 基础型</a><br>
+        <a href="#">CCE-3000 高级型</a><br>
+        <a href="#">CCE-5000 研究型</a><br>
+        <a href="#">定制方案</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>📧 info@chemctrl.com<br>📞 400-888-6666<br>🏢 化工控制技术中心</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ChemCtrl 化工控制实训平台. 保留所有权利. | 用于教育实训目的</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

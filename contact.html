@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 · ChemCtrl</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-icon">⚗️</span>
+      <span>ChemCtrl 化工控制</span>
+    </a>
+    <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">📋 产品说明书</a>
+      <a href="technology.html">🔬 控制技术</a>
+      <a href="cases.html">🏭 应用案例</a>
+      <a href="contact.html" class="active">📞 联系我们</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-content">
+
+<!-- ========== 页面 Hero ========== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>📞 联系我们</h1>
+    <p>期待与您的合作 — 为您提供最优质的化工控制实训解决方案</p>
+  </div>
+</section>
+
+<!-- ========== 联系表单 + 信息 ========== -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2" style="gap:48px;">
+      <!-- 左侧：联系表单 -->
+      <div>
+        <h2 style="margin-bottom:8px;">发送消息</h2>
+        <p style="color:var(--text-light);margin-bottom:28px;">填写以下表单，我们将在 24 小时内与您联系</p>
+        <form onsubmit="alert('感谢您的留言！我们会尽快回复。');return false;">
+          <div class="form-group">
+            <label for="name">姓名 *</label>
+            <input type="text" id="name" placeholder="请输入您的姓名" required>
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱 *</label>
+            <input type="email" id="email" placeholder="请输入您的邮箱地址" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">电话</label>
+            <input type="tel" id="phone" placeholder="请输入您的联系电话">
+          </div>
+          <div class="form-group">
+            <label for="org">单位/学校</label>
+            <input type="text" id="org" placeholder="请输入您的单位或学校名称">
+          </div>
+          <div class="form-group">
+            <label for="interest">感兴趣的产品</label>
+            <select id="interest">
+              <option value="">请选择</option>
+              <option value="cce2000">CCE-2000 基础型实训装置</option>
+              <option value="cce3000">CCE-3000 高级型实训装置</option>
+              <option value="cce5000">CCE-5000 研究型实训装置</option>
+              <option value="custom">定制化解决方案</option>
+              <option value="other">其他咨询</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">留言内容 *</label>
+            <textarea id="message" rows="5" placeholder="请描述您的需求或问题..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">✉️ 提交留言</button>
+        </form>
+      </div>
+
+      <!-- 右侧：联系信息 -->
+      <div>
+        <h2 style="margin-bottom:8px;">联系方式</h2>
+        <p style="color:var(--text-light);margin-bottom:28px;">多种方式与我们取得联系</p>
+
+        <div class="card" style="margin-bottom:20px;">
+          <div class="card-icon blue">📧</div>
+          <h3>电子邮箱</h3>
+          <p>销售咨询：sales@chemctrl.com<br>技术支持：support@chemctrl.com<br>售后服务：service@chemctrl.com</p>
+        </div>
+
+        <div class="card" style="margin-bottom:20px;">
+          <div class="card-icon teal">📞</div>
+          <h3>电话热线</h3>
+          <p>全国服务热线：400-888-6666<br>销售部：010-8888-6666<br>技术部：010-8888-7777<br>工作时间：周一至周五 8:30-17:30</p>
+        </div>
+
+        <div class="card" style="margin-bottom:20px;">
+          <div class="card-icon amber">🏢</div>
+          <h3>公司地址</h3>
+          <p>📍 北京市海淀区中关村科技园区<br>化工控制技术研发中心<br>邮编：100080</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon green">💬</div>
+          <h3>在线咨询</h3>
+          <p>微信客服：ChemCtrl_Service<br>QQ 客服：800-888-666<br>企业微信：ChemCtrl 化工控制</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 插图 -->
+    <div style="text-align:center;margin-top:48px;">
+      <img src="images/contact.svg" alt="联系我们" style="width:100%;max-width:320px;margin:0 auto;">
+    </div>
+  </div>
+</section>
+
+<!-- ========== 常见问题 ========== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>常见问题 FAQ</h2>
+      <p>关于产品与服务的常见疑问解答</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>❓ 装置的交货周期是多久？</h3>
+        <p>标准型号 CCE-2000 现货供应，下单后 15 个工作日内发货。定制型号根据具体配置，通常 30-45 个工作日。</p>
+      </div>
+      <div class="card">
+        <h3>❓ 是否提供安装调试服务？</h3>
+        <p>是的，我们提供免费的上门安装与调试服务，并包含 2 天的操作培训。首年质保期内免费维修。</p>
+      </div>
+      <div class="card">
+        <h3>❓ 装置是否支持二次开发？</h3>
+        <p>完全支持。装置提供 OPC UA 通信接口，可通过 MATLAB、Python、LabVIEW 等软件进行数据采集与算法开发。</p>
+      </div>
+      <div class="card">
+        <h3>❓ 是否提供实验指导书？</h3>
+        <p>每套装置配备完整的实验指导书（含 12 个标准实验项目）、PPT 课件与教学视频资源。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /page-content -->
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>⚗️ ChemCtrl 化工控制实训平台</h4>
+        <p>致力于为高等院校和职业院校提供先进的化工过程控制实训解决方案，培养具备工程实践能力的高素质人才。</p>
+      </div>
+      <div>
+        <h4>快速链接</h4>
+        <a href="index.html">产品说明书</a><br>
+        <a href="technology.html">控制技术</a><br>
+        <a href="cases.html">应用案例</a><br>
+        <a href="contact.html">联系我们</a>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <a href="#">CCE-2000 基础型</a><br>
+        <a href="#">CCE-3000 高级型</a><br>
+        <a href="#">CCE-5000 研究型</a><br>
+        <a href="#">定制方案</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>📧 info@chemctrl.com<br>📞 400-888-6666<br>🏢 化工控制技术中心</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ChemCtrl 化工控制实训平台. 保留所有权利. | 用于教育实训目的</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Cabinet -->
+  <rect x="60" y="20" width="280" height="260" rx="12" fill="#37474f" stroke="#263238" stroke-width="2.5"/>
+  <!-- Screen panel -->
+  <rect x="80" y="40" width="240" height="140" rx="8" fill="#eceff1" stroke="#90a4ae" stroke-width="2"/>
+  <!-- Screen bezel -->
+  <rect x="88" y="48" width="224" height="124" rx="5" fill="#1a237e"/>
+  <!-- Graph lines on screen -->
+  <polyline points="95,155 130,120 165,135 200,80 235,100 270,65 305,90" stroke="#66bb6a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <polyline points="95,160 130,135 165,145 200,110 235,120 270,95 305,110" stroke="#42a5f5" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="4 2"/>
+  <!-- Screen text -->
+  <text x="105" y="72" fill="#4fc3f7" font-size="9" font-family="monospace">STATUS: RUNNING</text>
+  <text x="105" y="86" fill="#a5d6a7" font-size="9" font-family="monospace">SP: 85.0°C  PV: 84.7°C</text>
+  <!-- Control buttons row 1 -->
+  <rect x="88" y="195" width="48" height="28" rx="5" fill="#4caf50"/>
+  <text x="112" y="214" text-anchor="middle" fill="white" font-size="10" font-weight="600">启动</text>
+  <rect x="148" y="195" width="48" height="28" rx="5" fill="#f44336"/>
+  <text x="172" y="214" text-anchor="middle" fill="white" font-size="10" font-weight="600">停止</text>
+  <rect x="208" y="195" width="48" height="28" rx="5" fill="#ff9800"/>
+  <text x="232" y="214" text-anchor="middle" fill="white" font-size="10" font-weight="600">复位</text>
+  <!-- Control buttons row 2 -->
+  <rect x="88" y="233" width="48" height="28" rx="5" fill="#546e7a"/>
+  <text x="112" y="252" text-anchor="middle" fill="white" font-size="9" font-weight="500">模式</text>
+  <rect x="148" y="233" width="48" height="28" rx="5" fill="#546e7a"/>
+  <text x="172" y="252" text-anchor="middle" fill="white" font-size="9" font-weight="500">设置</text>
+  <rect x="208" y="233" width="48" height="28" rx="5" fill="#546e7a"/>
+  <text x="232" y="252" text-anchor="middle" fill="white" font-size="9" font-weight="500">报警</text>
+  <!-- Emergency stop -->
+  <rect x="268" y="195" width="40" height="66" rx="6" fill="#b71c1c"/>
+  <text x="288" y="218" text-anchor="middle" fill="white" font-size="10" font-weight="700">急停</text>
+  <text x="288" y="238" text-anchor="middle" fill="white" font-size="8">EMG</text>
+  <!-- Indicator lights -->
+  <circle cx="93" cy="275" r="5" fill="#4caf50"/>
+  <text x="105" y="279" fill="#90a4ae" font-size="8" font-family="monospace">运行</text>
+  <circle cx="145" cy="275" r="5" fill="#ffeb3b"/>
+  <text x="157" y="279" fill="#90a4ae" font-size="8" font-family="monospace">待机</text>
+  <circle cx="200" cy="275" r="5" fill="#f44336"/>
+  <text x="212" y="279" fill="#90a4ae" font-size="8" font-family="monospace">故障</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none">
+  <defs>
+    <linearGradient id="tankGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#90caf9"/>
+      <stop offset="100%" stop-color="#42a5f5"/>
+    </linearGradient>
+    <linearGradient id="liquidGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="100%" stop-color="#0288d1"/>
+    </linearGradient>
+  </defs>
+  <!-- Reactor Tank -->
+  <ellipse cx="180" cy="320" rx="90" ry="12" fill="#455a64" opacity="0.3"/>
+  <rect x="110" y="140" width="140" height="180" rx="8" fill="url(#tankGrad)" stroke="#1565c0" stroke-width="2.5"/>
+  <rect x="110" y="200" width="140" height="120" rx="0" fill="url(#liquidGrad)" opacity="0.8"/>
+  <rect x="125" y="130" width="110" height="18" rx="4" fill="#546e7a"/>
+  <!-- Pipes -->
+  <rect x="95" y="175" width="20" height="8" rx="3" fill="#78909c"/>
+  <rect x="245" y="230" width="25" height="8" rx="3" fill="#78909c"/>
+  <rect x="245" y="260" width="25" height="8" rx="3" fill="#78909c"/>
+  <!-- Pressure gauge -->
+  <circle cx="180" cy="108" r="24" fill="#eceff1" stroke="#546e7a" stroke-width="2.5"/>
+  <line x1="180" y1="108" x2="195" y2="98" stroke="#c62828" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="180" cy="108" r="3" fill="#37474f"/>
+  <!-- Control Panel -->
+  <rect x="320" y="160" width="130" height="170" rx="10" fill="#37474f" stroke="#263238" stroke-width="2"/>
+  <rect x="340" y="178" width="90" height="50" rx="6" fill="#1a237e"/>
+  <!-- Screen content -->
+  <text x="370" y="198" text-anchor="middle" fill="#66bb6a" font-size="11" font-family="monospace">T: 85.3°C</text>
+  <text x="370" y="214" text-anchor="middle" fill="#42a5f5" font-size="11" font-family="monospace">P: 2.4 MPa</text>
+  <!-- Buttons -->
+  <circle cx="348" cy="250" r="8" fill="#4caf50"/>
+  <circle cx="378" cy="250" r="8" fill="#f44336"/>
+  <circle cx="408" cy="250" r="8" fill="#ff9800"/>
+  <rect x="340" y="272" width="90" height="8" rx="3" fill="#546e7a"/>
+  <rect x="340" y="290" width="90" height="8" rx="3" fill="#546e7a"/>
+  <!-- Connecting pipe -->
+  <path d="M250 200 Q285 195 320 200" stroke="#78909c" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Warning light -->
+  <circle cx="400" cy="178" r="6" fill="#ffeb3b" opacity="0.9">
+    <animate attributeName="opacity" values="0.9;0.3;0.9" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Labels -->
+  <text x="180" y="370" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif" font-weight="600">反应釜 · Reactor</text>
+  <text x="385" y="370" text-anchor="middle" fill="#ffffff" font-size="13" font-family="sans-serif" font-weight="600">控制系统 · DCS</text>
+</svg>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>应用案例 · ChemCtrl</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-icon">⚗️</span>
+      <span>ChemCtrl 化工控制</span>
+    </a>
+    <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">📋 产品说明书</a>
+      <a href="technology.html">🔬 控制技术</a>
+      <a href="cases.html" class="active">🏭 应用案例</a>
+      <a href="contact.html">📞 联系我们</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-content">
+
+<!-- ========== 页面 Hero ========== -->
+<section class="page-hero">
+  <div class="container">
+    <h1>🏭 应用案例</h1>
+    <p>实训装置在高校教育与工业培训中的成功实践</p>
+  </div>
+</section>
+
+<!-- ========== 高校教学案例 ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>高校教学案例</h2>
+      <p>全国多所高校已将本装置纳入教学实验室</p>
+    </div>
+    <div class="grid-3">
+      <div class="case-card">
+        <div class="case-card-image" style="background:linear-gradient(135deg,#0d3b66,#1a5f8a);">
+          <img src="images/hero.svg" alt="化工大学案例" style="width:70%;opacity:0.9;">
+        </div>
+        <div class="case-card-body">
+          <span class="tag tag-blue">🏛️ 化工大学</span>
+          <h3>化学反应工程实验室</h3>
+          <p>部署 8 套 CCE-2000 装置，开设"化学反应工程""过程控制"等课程实验，年均服务学生 400+ 人次。学生通过实际操作掌握了 PID 整定、串级控制等核心技能。</p>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-card-image" style="background:linear-gradient(135deg,#00838f,#00acc1);">
+          <img src="images/control-system.svg" alt="科技大学案例" style="width:65%;opacity:0.9;">
+        </div>
+        <div class="case-card-body">
+          <span class="tag tag-teal">🎓 科技大学</span>
+          <h3>自动化专业实训中心</h3>
+          <p>将 12 套装置集成到 DCS 实训网络中，模拟真实工厂的控制室环境。学生分组进行"内操+外操"联合训练，模拟工业控制室与现场操作的协作模式。</p>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-card-image" style="background:linear-gradient(135deg,#e65100,#f57c00);">
+          <img src="images/process.svg" alt="职业院校案例" style="width:70%;opacity:0.9;">
+        </div>
+        <div class="case-card-body">
+          <span class="tag tag-amber">🔧 职业院校</span>
+          <h3>化工装备技术专业</h3>
+          <p>结合"1+X"证书制度，将装置操作纳入职业技能等级考核。已累计培训 600+ 名学生取得化工总控工中级/高级职业资格证书。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 企业培训案例 ========== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <h2>企业培训案例</h2>
+      <p>助力化工企业提升员工操作技能与安全意识</p>
+    </div>
+    <div class="grid-3">
+      <div class="case-card">
+        <div class="case-card-image" style="background:linear-gradient(135deg,#1b5e20,#388e3c);">
+          <img src="images/safety.svg" alt="石化企业案例" style="width:55%;opacity:0.9;">
+        </div>
+        <div class="case-card-body">
+          <span class="tag tag-blue">🏗️ 石化集团</span>
+          <h3>新员工岗前培训</h3>
+          <p>采用 CCE-3000 高级型装置对新入职操作工进行为期 2 周的集中培训，涵盖工艺流程认知、DCS 操作、异常工况处置、应急演练等内容。</p>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-card-image" style="background:linear-gradient(135deg,#4a148c,#7b1fa2);">
+          <img src="images/reactor.svg" alt="精细化工案例" style="width:60%;opacity:0.9;">
+        </div>
+        <div class="case-card-body">
+          <span class="tag tag-teal">💊 精细化工</span>
+          <h3>间歇工艺优化培训</h3>
+          <p>利用装置的反应釜模块模拟精细化工间歇生产，培训操作员掌握升温速率控制、恒温维持、终点判断等关键技能，显著减少实际生产中的批次不合格率。</p>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-card-image" style="background:linear-gradient(135deg,#b71c1c,#e53935);">
+          <img src="images/control-system.svg" alt="安全培训案例" style="width:65%;opacity:0.9;">
+        </div>
+        <div class="case-card-body">
+          <span class="tag tag-amber">🚨 安全培训中心</span>
+          <h3>化工安全应急演练</h3>
+          <p>在安全可控的实训环境中模拟超温、超压、泄漏等异常工况，训练操作员的应急处置能力。已为 30+ 家企业提供安全培训服务。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 典型实验项目 ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>典型实验项目</h2>
+      <p>基于本装置可开展的实验教学项目</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-icon blue">1️⃣</div>
+        <h3>温度 PID 控制实验</h3>
+        <p>学习 PID 参数（P/I/D）对控制效果的影响，掌握工程整定方法（临界比例度法、衰减曲线法），分析不同参数下的响应曲线。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">2️⃣</div>
+        <h3>串级控制系统实验</h3>
+        <p>构建反应釜温度-夹套温度串级控制回路，对比单回路与串级控制的抗扰动性能，理解副回路的快速补偿作用。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon amber">3️⃣</div>
+        <h3>安全联锁系统实验</h3>
+        <p>设计与验证温度上限联锁、压力上限联锁、搅拌电流联锁等安全逻辑，理解 ESD 紧急停车系统的工作原理。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon green">4️⃣</div>
+        <h3>DCS 组态与通信实验</h3>
+        <p>学习 DCS 项目创建、I/O 组态、控制回路组态、HMI 画面设计，掌握 OPC UA 数据通信与上位机集成。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon blue">5️⃣</div>
+        <h3>流量比值控制实验</h3>
+        <p>实现两路进料按设定比例自动调节，学习比值器的配置与使用，分析不同比值设定下的混合效果。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">6️⃣</div>
+        <h3>综合流程实训</h3>
+        <p>整合温度、压力、液位、流量四个控制回路，模拟完整化工生产流程，进行开车、正常运行、停车全流程操作。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /page-content -->
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>⚗️ ChemCtrl 化工控制实训平台</h4>
+        <p>致力于为高等院校和职业院校提供先进的化工过程控制实训解决方案，培养具备工程实践能力的高素质人才。</p>
+      </div>
+      <div>
+        <h4>快速链接</h4>
+        <a href="index.html">产品说明书</a><br>
+        <a href="technology.html">控制技术</a><br>
+        <a href="cases.html">应用案例</a><br>
+        <a href="contact.html">联系我们</a>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <a href="#">CCE-2000 基础型</a><br>
+        <a href="#">CCE-3000 高级型</a><br>
+        <a href="#">CCE-5000 研究型</a><br>
+        <a href="#">定制方案</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>📧 info@chemctrl.com<br>📞 400-888-6666<br>🏢 化工控制技术中心</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ChemCtrl 化工控制实训平台. 保留所有权利. | 用于教育实训目的</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

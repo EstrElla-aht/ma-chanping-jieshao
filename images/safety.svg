@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Shield -->
+  <path d="M200 25 L320 60 L320 160 Q320 240 200 280 Q80 240 80 160 L80 60 Z" fill="#e3f2fd" stroke="#1565c0" stroke-width="3"/>
+  <path d="M200 55 L290 80 L290 160 Q290 220 200 252 Q110 220 110 160 L110 80 Z" fill="#bbdefb" stroke="#1565c0" stroke-width="1.5"/>
+  <!-- Checkmark -->
+  <polyline points="155,168 190,200 250,135" stroke="#2e7d32" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Text -->
+  <text x="200" y="298" text-anchor="middle" fill="#455a64" font-size="13" font-weight="600">安全第一 · Safety First</text>
+</svg>

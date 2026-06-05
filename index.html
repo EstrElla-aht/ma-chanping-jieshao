@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>化工控制实训装置 · 产品说明书</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-icon">⚗️</span>
+      <span>ChemCtrl 化工控制</span>
+    </a>
+    <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html" class="active">📋 产品说明书</a>
+      <a href="technology.html">🔬 控制技术</a>
+      <a href="cases.html">🏭 应用案例</a>
+      <a href="contact.html">📞 联系我们</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-content">
+
+<!-- ========== Hero ========== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content animate">
+      <h1>化工控制实训装置<br><span>产品说明书</span></h1>
+      <p>新一代化工过程控制综合实训平台，集 DCS 集散控制、PID 调节、安全联锁于一体，为工程教育提供真实的工业控制体验。</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="#specs" class="btn btn-primary">📖 查看规格</a>
+        <a href="contact.html" class="btn btn-outline">💬 咨询详情</a>
+      </div>
+    </div>
+    <div class="hero-image animate">
+      <img src="images/hero.svg" alt="化工控制实训装置示意图" style="width:100%;max-width:460px;">
+    </div>
+  </div>
+</section>
+
+<!-- ========== 产品概述 ========== -->
+<section class="section" id="overview">
+  <div class="container">
+    <div class="section-header">
+      <h2>产品概述</h2>
+      <p>专为高校化工、自动化专业设计的综合实训平台</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-icon blue">🎯</div>
+        <h3>真实工业场景</h3>
+        <p>模拟实际化工生产过程中的温度、压力、流量、液位四大参数控制，还原工业现场操作环境。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">🧠</div>
+        <h3>智能控制系统</h3>
+        <p>内置西门子 S7-1200 PLC 与 DCS 架构，支持 PID 自整定、串级控制、前馈控制等高级算法。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon amber">🛡️</div>
+        <h3>安全联锁保护</h3>
+        <p>多重安全联锁机制：超温报警、超压泄放、紧急停车（ESD），符合化工安全规范要求。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon green">📊</div>
+        <h3>数据采集分析</h3>
+        <p>实时数据采集与趋势显示，支持历史数据回放、报表生成，便于实验分析与教学考核。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon blue">🔧</div>
+        <h3>模块化设计</h3>
+        <p>各功能单元独立成模块，可自由组合，支持从基础实验到综合实训的渐进式教学。</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal">🌐</div>
+        <h3>远程监控</h3>
+        <p>支持 OPC UA 通信协议，可通过局域网或互联网远程监控装置运行状态。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 装置结构 ========== -->
+<section class="section section-alt" id="structure">
+  <div class="container">
+    <div class="section-header">
+      <h2>装置结构</h2>
+      <p>实训装置由以下核心模块组成</p>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-text">
+        <h3>🎛️ 控制柜模块</h3>
+        <p>集成 PLC 控制器、I/O 模块、继电器、接线端子等，是整个装置的控制核心。</p>
+        <ul>
+          <li>西门子 S7-1200 CPU 1214C</li>
+          <li>8 路模拟量输入 / 4 路模拟量输出</li>
+          <li>16 路数字量输入 / 16 路数字量输出</li>
+          <li>工业触控一体机 HMI（12 寸）</li>
+        </ul>
+      </div>
+      <div class="feature-image">
+        <img src="images/control-system.svg" alt="控制柜" style="width:100%;max-width:380px;">
+      </div>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-text">
+        <h3>⚗️ 反应釜模块</h3>
+        <p>夹套式搅拌反应釜，模拟实际化工反应过程，支持温度、压力、搅拌速度的精确控制。</p>
+        <ul>
+          <li>316L 不锈钢材质，容积 10L</li>
+          <li>电加热 + 循环水冷却双模式</li>
+          <li>变频调速搅拌（0~1500 rpm）</li>
+          <li>温度范围：室温 ~ 200°C</li>
+        </ul>
+      </div>
+      <div class="feature-image">
+        <img src="images/reactor.svg" alt="反应釜" style="width:100%;max-width:380px;">
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-text">
+        <h3>🔀 管路与仪表模块</h3>
+        <p>完整的工艺管路系统，配备各类工业级传感器与执行器，实现过程参数的测量与控制。</p>
+        <ul>
+          <li>电磁流量计、差压液位计</li>
+          <li>PT100 热电阻温度传感器</li>
+          <li>压力变送器（0~10 MPa）</li>
+          <li>电动调节阀、电磁阀</li>
+        </ul>
+      </div>
+      <div class="feature-image">
+        <img src="images/process.svg" alt="工艺流程" style="width:100%;max-width:400px;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 技术规格 ========== -->
+<section class="section" id="specs">
+  <div class="container">
+    <div class="section-header">
+      <h2>技术规格</h2>
+      <p>详细技术参数一览</p>
+    </div>
+    <div style="overflow-x:auto;">
+      <table class="specs-table">
+        <thead>
+          <tr><th>项目</th><th>参数</th><th>说明</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>装置型号</strong></td><td>ChemCtrl-CCE-2000</td><td>第二代化工控制实训装置</td></tr>
+          <tr><td><strong>供电电源</strong></td><td>AC 380V / 50Hz，三相五线</td><td>总功率 ≤ 8 kW</td></tr>
+          <tr><td><strong>控制核心</strong></td><td>西门子 S7-1200 + HMI</td><td>支持 Profinet 通信</td></tr>
+          <tr><td><strong>反应釜容积</strong></td><td>10 L（有效容积 7 L）</td><td>316L 不锈钢，夹套式</td></tr>
+          <tr><td><strong>温度范围</strong></td><td>室温 ~ 200°C</td><td>控制精度 ±0.5°C</td></tr>
+          <tr><td><strong>压力范围</strong></td><td>常压 ~ 5 MPa</td><td>配备安全阀与爆破片</td></tr>
+          <tr><td><strong>搅拌转速</strong></td><td>0 ~ 1500 rpm</td><td>变频无级调速</td></tr>
+          <tr><td><strong>外形尺寸</strong></td><td>1800 × 800 × 1900 mm</td><td>含控制柜与操作台</td></tr>
+          <tr><td><strong>整机重量</strong></td><td>约 350 kg</td><td>含所有模块</td></tr>
+          <tr><td><strong>通信接口</strong></td><td>Profinet / OPC UA / Modbus TCP</td><td>支持远程访问</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 操作说明 ========== -->
+<section class="section section-alt" id="operation">
+  <div class="container">
+    <div class="section-header">
+      <h2>操作流程</h2>
+      <p>标准化实验操作步骤</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h4>开机检查</h4>
+        <p>确认供电、供水、供气正常，检查各阀门初始状态，确保安全联锁处于待机状态。</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h4>系统上电</h4>
+        <p>依次合上总电源、控制电源、仪表电源断路器，等待 PLC 与 HMI 完成启动自检。</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h4>参数设定</h4>
+        <p>在 HMI 触摸屏上设定目标温度、压力、搅拌转速等工艺参数，选择控制模式。</p>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <h4>启动运行</h4>
+        <p>按下"启动"按钮，装置进入自动运行状态，观察各参数实时趋势曲线。</p>
+      </div>
+      <div class="step">
+        <div class="step-number">5</div>
+        <h4>数据记录</h4>
+        <p>通过上位机软件记录实验数据，生成报表与趋势图，完成实验分析报告。</p>
+      </div>
+      <div class="step">
+        <div class="step-number">6</div>
+        <h4>停机断电</h4>
+        <p>按规程停止加热与搅拌，待温度降至安全范围后关闭系统电源，整理实验台。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 安全须知 ========== -->
+<section class="section" id="safety">
+  <div class="container">
+    <div class="section-header">
+      <h2>⚠️ 安全须知</h2>
+      <p>操作前请务必阅读以下安全事项</p>
+    </div>
+    <div class="grid-2">
+      <div class="alert alert-danger">
+        <strong>🚫 禁止事项</strong><br>
+        严禁在未接地情况下通电运行；严禁超温超压操作；严禁在装置运行时打开电气柜门；严禁带电插拔通信线缆。
+      </div>
+      <div class="alert alert-warning">
+        <strong>⚠️ 注意事项</strong><br>
+        操作人员须经培训合格后方可上岗；实验过程中须全程佩戴防护眼镜与实验服；高温管路须加装隔热保护套。
+      </div>
+      <div class="alert alert-info">
+        <strong>ℹ️ 维护建议</strong><br>
+        每月检查一次电气接线是否松动；每季度校准一次传感器；每年进行一次全面的安全阀校验与耐压试验。
+      </div>
+      <div class="alert alert-success">
+        <strong>✅ 应急处理</strong><br>
+        发生异常时立即按下急停按钮；泄漏时关闭上游阀门并通风；电气火灾使用干粉或 CO₂ 灭火器。
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px;">
+      <img src="images/safety.svg" alt="安全第一" style="width:100%;max-width:260px;margin:0 auto;">
+    </div>
+  </div>
+</section>
+
+</div><!-- /page-content -->
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>⚗️ ChemCtrl 化工控制实训平台</h4>
+        <p>致力于为高等院校和职业院校提供先进的化工过程控制实训解决方案，培养具备工程实践能力的高素质人才。</p>
+      </div>
+      <div>
+        <h4>快速链接</h4>
+        <a href="index.html">产品说明书</a><br>
+        <a href="technology.html">控制技术</a><br>
+        <a href="cases.html">应用案例</a><br>
+        <a href="contact.html">联系我们</a>
+      </div>
+      <div>
+        <h4>产品系列</h4>
+        <a href="#">CCE-2000 基础型</a><br>
+        <a href="#">CCE-3000 高级型</a><br>
+        <a href="#">CCE-5000 研究型</a><br>
+        <a href="#">定制方案</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>📧 info@chemctrl.com<br>📞 400-888-6666<br>🏢 化工控制技术中心</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ChemCtrl 化工控制实训平台. 保留所有权利. | 用于教育实训目的</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

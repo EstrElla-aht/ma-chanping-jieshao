@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" fill="none">
+  <!-- Tank 1 -->
+  <rect x="15" y="60" width="70" height="100" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <rect x="15" y="100" width="70" height="60" rx="0" fill="#64b5f6" opacity="0.5"/>
+  <text x="50" y="75" text-anchor="middle" fill="#0d3b66" font-size="10" font-weight="600">原料罐</text>
+  <!-- Arrow 1 -->
+  <line x1="85" y1="110" x2="130" y2="110" stroke="#546e7a" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <defs><marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#546e7a"/></marker></defs>
+  <!-- Pump -->
+  <circle cx="148" cy="110" r="18" fill="#eceff1" stroke="#546e7a" stroke-width="2"/>
+  <text x="148" y="115" text-anchor="middle" fill="#37474f" font-size="9" font-weight="600">泵</text>
+  <!-- Arrow 2 -->
+  <line x1="166" y1="110" x2="210" y2="110" stroke="#546e7a" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <!-- Reactor (center) -->
+  <rect x="210" y="40" width="90" height="140" rx="10" fill="#bbdefb" stroke="#0d47a1" stroke-width="2.5"/>
+  <rect x="210" y="100" width="90" height="80" rx="0" fill="#42a5f5" opacity="0.45"/>
+  <rect x="240" y="25" width="30" height="18" rx="4" fill="#546e7a"/>
+  <text x="255" y="70" text-anchor="middle" fill="#0d3b66" font-size="10" font-weight="700">反应釜</text>
+  <text x="255" y="125" text-anchor="middle" fill="#fff" font-size="8">85°C</text>
+  <!-- Arrow 3 -->
+  <line x1="300" y1="110" x2="345" y2="110" stroke="#546e7a" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <!-- Separator -->
+  <rect x="345" y="50" width="65" height="120" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="377" y="70" text-anchor="middle" fill="#1b5e20" font-size="9" font-weight="600">分离器</text>
+  <!-- Arrow 4 -->
+  <line x1="410" y1="110" x2="455" y2="110" stroke="#546e7a" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <!-- Product tank -->
+  <rect x="455" y="60" width="40" height="100" rx="6" fill="#fff3e0" stroke="#f57c00" stroke-width="1.5"/>
+  <text x="475" y="115" text-anchor="middle" fill="#e65100" font-size="9" font-weight="600">产品</text>
+  <!-- Bottom line -->
+  <text x="250" y="195" text-anchor="middle" fill="#64748b" font-size="11">典型化工工艺流程</text>
+</svg>
